@@ -197,7 +197,7 @@ export default function Portfolio() {
                         </h1>
                         <p className="mt-3 text-lg text-muted-foreground">{TITLE}</p>
                         <div className="mt-6 flex flex-wrap items-center gap-3">
-                            <a href="/Ojei_Victory_CV.pdf" download>
+                            <a href="/Ojei Victory_CV.pdf" download>
                                 <Button size="sm" className="rounded-2xl"><ExternalLink className="h-4 w-4 mr-2" />Download CV</Button>
                             </a>
                             <a href={`mailto:${EMAIL}`}><Button size="sm" className="rounded-2xl"><Mail className="h-4 w-4 mr-2" />Email me</Button></a>
